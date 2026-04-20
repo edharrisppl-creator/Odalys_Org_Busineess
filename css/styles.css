@@ -11,7 +11,7 @@
    CSS CUSTOM PROPERTIES
    ============================================================ */
 :root {
-  /* Colors — Warm Neutral Palette */
+  /* Colors — Charcoal + Deep Wine Palette */
   --bg-primary:    #FAF9F7;
   --bg-secondary:  #F0EDE8;
   --bg-tertiary:   #E8E1D9;
@@ -22,9 +22,9 @@
   --text-secondary: #6B6560;
   --text-muted:     #9B958F;
 
-  --accent:        #8B7355;
-  --accent-light:  #C4B49B;
-  --accent-pale:   #EDE7DF;
+  --accent:        #8B3E52;
+  --accent-light:  #C48A9A;
+  --accent-pale:   #F5ECF0;
 
   --white:         #FFFFFF;
   --border:        #E5E0D8;
@@ -980,8 +980,8 @@ p {
 }
 
 .before-after__ph--before {
-  background-color: #D4CCBF;
-  color: #8B7355;
+  background-color: var(--bg-tertiary);
+  color: var(--accent);
 }
 
 .before-after__ph--after {
