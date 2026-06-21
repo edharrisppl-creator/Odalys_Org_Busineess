@@ -1,0 +1,486 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Book a free home organization consultation with Odalys Harris - call us, request a quote, or submit a booking request online." />
+    <title>Contact &amp; Book | Odalys Harris - Home Organization</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <a class="sr-only" href="#main-content">Skip to main content</a>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav__inner">
+                <a href="index.html" class="nav__brand" aria-label="Odalys Harris Home">
+                    <span class="nav__brand-name">Odalys Harris</span>
+                    <span class="nav__brand-tagline">Designed for How You Live</span>
+                </a>
+                <ul class="nav__links" role="list">
+                    <li><a href="index.html" class="nav__link">Home</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="services.html" class="nav__link">Services</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                    <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+                    <li><a href="faq.html" class="nav__link">FAQ</a></li>
+                </ul>
+                <a href="#book" class="btn btn--primary nav__cta">Book a Consult</a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Open navigation menu"
+                    aria-controls="mobile-menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="nav__mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+        <a href="index.html" class="nav__mobile-link">Home</a>
+        <a href="about.html" class="nav__mobile-link">About</a>
+        <a href="services.html" class="nav__mobile-link">Services</a>
+        <a href="gallery.html" class="nav__mobile-link">Gallery</a>
+        <a href="pricing.html" class="nav__mobile-link">Pricing</a>
+        <a href="testimonials.html" class="nav__mobile-link">Testimonials</a>
+        <a href="faq.html" class="nav__mobile-link">FAQ</a>
+        <a href="#book" class="nav__mobile-link">Book a Consult</a>
+    </div>
+
+    <!-- MAIN -->
+    <main id="main-content">
+
+        <!-- PAGE HEADER -->
+                <section class="hero hero--page" aria-label="Contact page header">
+            <div class="hero-carousel" id="hero-carousel" role="region" aria-label="Featured spaces carousel" aria-live="polite">
+                <div class="hero-carousel__track" id="hero-carousel-track">
+                    <div class="hero-slide" aria-label="Slide 1 of 5: Organized pantry">
+                        <img src="images/Ai%20generated/after/pantry.jpeg" alt="Organized pantry with clear containers and warm storage" class="hero-slide__img" />
+                    </div>
+                    <div class="hero-slide" aria-label="Slide 2 of 5: Organized closet">
+                        <img src="images/Ai%20generated/after/closet.jpeg" alt="Organized closet with folded clothing and storage bins" class="hero-slide__img" />
+                    </div>
+                    <div class="hero-slide" aria-label="Slide 3 of 5: Original drawer detail">
+                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Original organized dresser drawer detail" class="hero-slide__img" />
+                    </div>
+                    <div class="hero-slide" aria-label="Slide 4 of 5: Organized kitchen cabinet">
+                        <img src="images/Ai%20generated/after/After%20Kitchen%20Cabinet.jpeg" alt="Organized kitchen cabinet after reset" class="hero-slide__img" />
+                    </div>
+                    <div class="hero-slide" aria-label="Slide 5 of 5: Organized bathroom cabinet">
+                        <img src="images/Ai%20generated/after/bathroom%20sink%20cabinet.jpeg" alt="Organized bathroom sink cabinet storage" class="hero-slide__img" />
+                    </div>
+                </div>
+
+                <button class="hero-carousel__arrow hero-carousel__arrow--prev" id="hero-prev" aria-label="Previous slide" aria-controls="hero-carousel">&#8592;</button>
+                <button class="hero-carousel__arrow hero-carousel__arrow--next" id="hero-next" aria-label="Next slide" aria-controls="hero-carousel">&#8594;</button>
+
+                <div class="hero-carousel__dots" role="tablist" aria-label="Carousel slide indicators">
+                    <button class="hero-carousel__dot active" role="tab" aria-selected="true" aria-label="Go to slide 1" data-slide="0"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 2" data-slide="1"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 3" data-slide="2"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 4" data-slide="3"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 5" data-slide="4"></button>
+                </div>
+            </div>
+
+            <div class="hero__overlay">
+                <div class="hero__content">
+                    <p class="hero__overline">Get in Touch</p>
+                    <h1 class="hero__title">Let's Talk About<br>Your Space</h1>
+                    <p class="hero__subtitle">Ready to get started? Have a question? Reach out by phone, email, or fill out a form below - we would love to hear from you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- --- CONTACT INFO + QUOTE REQUEST --- -->
+        <section class="section" aria-labelledby="contact-section-heading">
+            <div class="container">
+                <div class="grid-2" style="gap:var(--space-xl); align-items:start;">
+
+                    <!-- CONTACT INFO -->
+                    <div>
+                        <span class="overline" style="margin-bottom:.75rem;">Reach Us Directly</span>
+                        <h2 id="contact-section-heading"
+                            style="font-size:clamp(1.75rem,3vw,2.5rem); margin-bottom:var(--space-md);">Contact
+                            Information</h2>
+                        <div class="divider divider--left" style="margin-bottom:var(--space-md);"></div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon" aria-hidden="true"></div>
+                            <div class="contact-info-text">
+                                <h4>Phone</h4>
+                                <p><a href="tel:+10000000000">[Phone Number]</a></p>
+                                <p style="font-size:.8rem; color:var(--text-muted);">Preferred method - we'd love to
+                                    talk</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon" aria-hidden="true"></div>
+                            <div class="contact-info-text">
+                                <h4>Email</h4>
+                                <p><a href="mailto:hello@odalysharris.com">[Email Address]</a></p>
+                                <p style="font-size:.8rem; color:var(--text-muted);">We respond within 1-2 business days
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon" aria-hidden="true"></div>
+                            <div class="contact-info-text">
+                                <h4>Service Area</h4>
+                                <p>[City, State] and surrounding areas</p>
+                                <p style="font-size:.8rem; color:var(--text-muted);">Contact us to confirm availability
+                                    in your area</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon" aria-hidden="true"></div>
+                            <div class="contact-info-text">
+                                <h4>Availability</h4>
+                                <p>By appointment only</p>
+                                <p style="font-size:.8rem; color:var(--text-muted);">Flexible scheduling, including
+                                    evenings &amp; weekends</p>
+                            </div>
+                        </div>
+
+                        <!-- DIRECT CTA CARD -->
+                        <div
+                            style="margin-top:var(--space-lg); padding:var(--space-md); background-color:var(--bg-dark); color:var(--white);">
+                            <h4 style="color:var(--white); margin-bottom:.5rem; font-size:1.2rem;">Prefer to Call?</h4>
+                            <p
+                                style="color:rgba(255,255,255,0.7); max-width:none; margin-bottom:var(--space-sm); font-size:.9rem;">
+                                The fastest way to get started is always a phone call. We'll answer your questions and
+                                schedule your free consultation right away.</p>
+                            <a href="tel:+10000000000" class="btn btn--outline-light"
+                                style="width:100%; justify-content:center;">[Phone Number]</a>
+                        </div>
+                    </div>
+
+                    <!-- QUOTE REQUEST FORM -->
+                    <div id="quote">
+                        <span class="overline" style="margin-bottom:.75rem;">Quote Request</span>
+                        <h2 style="font-size:clamp(1.75rem,3vw,2.5rem); margin-bottom:var(--space-sm);">Request a Quote
+                        </h2>
+                        <div class="divider divider--left" style="margin-bottom:var(--space-md);"></div>
+
+                        <!--
+              ------------------------------------------------------
+              WEBFORMAFY FORM - QUOTE REQUEST
+              ------------------------------------------------------
+              To embed your WebFormafy Quote Request form:
+                1. Log in to WebFormafy at https://webformafy.com
+                2. Navigate to Forms - Quote Request Form
+                3. Click "Share" or "Embed"
+                4. Copy the embed code
+                5. REPLACE the div below (.webformafy-placeholder) with the embed code
+
+              The form below is a styled placeholder for development purposes.
+              ------------------------------------------------------
+            -->
+
+                        <!-- REPLACE THIS BLOCK WITH YOUR WEBFORMAFY QUOTE REQUEST EMBED CODE -->
+                        <div class="form-wrapper">
+                            <p class="form-title">Tell Us About Your Space</p>
+                            <p class="form-subtitle">Fill out this form and we'll follow up within 1-2 business days
+                                with a custom quote for your project.</p>
+
+                            <form action="#" method="POST" novalidate aria-label="Quote request form">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="q-first-name">First Name *</label>
+                                        <input type="text" id="q-first-name" name="first_name" placeholder="Jane"
+                                            required autocomplete="given-name" />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="q-last-name">Last Name *</label>
+                                        <input type="text" id="q-last-name" name="last_name" placeholder="Smith"
+                                            required autocomplete="family-name" />
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="q-phone">Phone Number *</label>
+                                        <input type="tel" id="q-phone" name="phone" placeholder="(000) 000-0000"
+                                            required autocomplete="tel" />
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="q-email">Email Address</label>
+                                        <input type="email" id="q-email" name="email" placeholder="jane@example.com"
+                                            autocomplete="email" />
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="q-city">City / Neighborhood</label>
+                                    <input type="text" id="q-city" name="city" placeholder="[City, State]"
+                                        autocomplete="address-level2" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="q-spaces">Which spaces need organizing? *</label>
+                                    <select id="q-spaces" name="spaces" required>
+                                        <option value="" disabled selected>Select a space</option>
+                                        <option value="pantry">Pantry</option>
+                                        <option value="closet">Closet</option>
+                                        <option value="kitchen">Kitchen Cabinets</option>
+                                        <option value="bathroom">Bathroom Cabinet / Vanity</option>
+                                        <option value="multiple">Multiple Spaces</option>
+                                        <option value="whole-home">Whole Home</option>
+                                        <option value="other">Other / Not Sure</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="q-message">Tell us more about your space or needs</label>
+                                    <textarea id="q-message" name="message"
+                                        placeholder="Describe what you're working with - size of the space, current challenges, or anything that will help us prepare a quote..."></textarea>
+                                </div>
+                                <button type="submit" class="btn btn--primary"
+                                    style="width:100%; justify-content:center;">
+                                    Submit Quote Request
+                                </button>
+                                <p class="form-note" style="margin-top:.75rem; text-align:center;">We'll respond within
+                                    1-2 business days. Your information is never shared.</p>
+                            </form>
+                        </div>
+                        <!-- END WEBFORMAFY QUOTE REQUEST PLACEHOLDER -->
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BOOKING SECTION  -->
+        <section class="section section--alt" id="book" aria-labelledby="booking-heading" tabindex="-1">
+            <div class="container">
+
+                <div class="section-header">
+                    <span class="overline">Schedule Your Session</span>
+                    <h2 id="booking-heading">Book a Consultation</h2>
+                    <div class="divider"></div>
+                    <p>Your free consultation is the first step. Use the form below to request your preferred date and
+                        time, and we'll confirm your appointment.</p>
+                </div>
+
+                <!--
+          ------------------------------------------------------
+          WEBFORMAFY FORM - CONSULTATION BOOKING
+          ------------------------------------------------------
+          To embed your WebFormafy Consultation Booking form:
+            1. Log in to WebFormafy at https://webformafy.com
+            2. Navigate to Forms - Consultation Booking Form
+            3. Click "Share" or "Embed"
+            4. Copy the embed code
+            5. REPLACE the div below (.webformafy-placeholder) with the embed code
+          ------------------------------------------------------
+        -->
+
+                <!-- REPLACE THIS BLOCK WITH YOUR WEBFORMAFY CONSULTATION BOOKING EMBED CODE -->
+                <div class="container--narrow" style="margin:0 auto;">
+                    <div class="form-wrapper">
+                        <p class="form-title">Book Your Free Consultation</p>
+                        <p class="form-subtitle">No commitment required. Fill out your details and preferred timing and
+                            we'll reach out promptly to confirm.</p>
+
+                        <form action="#" method="POST" novalidate aria-label="Consultation booking form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-first-name">First Name *</label>
+                                    <input type="text" id="b-first-name" name="first_name" placeholder="Jane" required
+                                        autocomplete="given-name" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="b-last-name">Last Name *</label>
+                                    <input type="text" id="b-last-name" name="last_name" placeholder="Smith" required
+                                        autocomplete="family-name" />
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-phone">Phone Number *</label>
+                                    <input type="tel" id="b-phone" name="phone" placeholder="(000) 000-0000" required
+                                        autocomplete="tel" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="b-email">Email Address</label>
+                                    <input type="email" id="b-email" name="email" placeholder="jane@example.com"
+                                        autocomplete="email" />
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-address">City / Neighborhood *</label>
+                                <input type="text" id="b-address" name="city" placeholder="[City, State]" required
+                                    autocomplete="address-level2" />
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="b-date">Preferred Date</label>
+                                    <input type="date" id="b-date" name="preferred_date" />
+                                </div>
+                                <div class="form-group">
+                                    <label for="b-time">Preferred Time</label>
+                                    <select id="b-time" name="preferred_time">
+                                        <option value="" disabled selected>Select a time range</option>
+                                        <option value="morning">Morning (8am - 12pm)</option>
+                                        <option value="afternoon">Afternoon (12pm - 4pm)</option>
+                                        <option value="evening">Evening (4pm - 7pm)</option>
+                                        <option value="flexible">Flexible / Any Time</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-service">Service of Interest</label>
+                                <select id="b-service" name="service">
+                                    <option value="" disabled selected>What can we help with?</option>
+                                    <option value="pantry">Pantry Organization</option>
+                                    <option value="closet">Closet Organization</option>
+                                    <option value="kitchen">Kitchen Cabinet Organization</option>
+                                    <option value="bathroom">Bathroom Organization</option>
+                                    <option value="multiple">Multiple Spaces</option>
+                                    <option value="whole-home">Whole Home</option>
+                                    <option value="not-sure">Not Sure Yet</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-notes">Anything you'd like us to know?</label>
+                                <textarea id="b-notes" name="notes"
+                                    placeholder="Share any details about your home, your schedule, or specific challenges you'd like help with..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary" style="width:100%; justify-content:center;">
+                                Request My Free Consultation
+                            </button>
+                            <p class="form-note" style="margin-top:.75rem; text-align:center;">We'll follow up to
+                                confirm your appointment. No spam, ever.</p>
+                        </form>
+                    </div>
+                </div>
+                <!-- END WEBFORMAFY CONSULTATION BOOKING PLACEHOLDER -->
+
+            </div>
+        </section>
+
+        <!-- --- UPCOMING: INTAKE FORM --- -->
+        <section class="section" aria-labelledby="intake-heading">
+            <div class="container container--narrow">
+                <div
+                    style="padding:var(--space-md); border:1px dashed var(--border-mid); background-color:var(--bg-secondary); text-align:center;">
+                    <span class="overline" style="margin-bottom:.5rem;">Coming Soon</span>
+                    <h3 id="intake-heading" style="margin-bottom:.75rem; font-size:1.4rem;">Client Intake Form</h3>
+                    <p style="margin:0 auto var(--space-sm); max-width:55ch;">A detailed intake form is being developed
+                        to help us prepare for your project in advance. Once available, you'll complete it after booking
+                        your consultation.</p>
+                    <a href="#book" class="btn btn--outline" style="margin-top:.5rem;">Book Now While It's Available</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- MAP / SERVICE AREA  -->
+        <section class="section section--alt" aria-labelledby="area-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Where We Work</span>
+                    <h2 id="area-heading">Service Area</h2>
+                    <div class="divider"></div>
+                    <p>We serve [City, State] and surrounding communities. Not sure if we cover your neighborhood? Just
+                        ask - we're always happy to confirm.</p>
+                </div>
+                <!--
+          MAP PLACEHOLDER
+          Replace the div below with an embedded Google Map or Mapbox iframe
+          showing the service area. Example:
+            <iframe src="https://maps.google.com/maps?q=[address]&output=embed"
+                    width="100%" height="400" style="border:0;" allowfullscreen
+                    loading="lazy" title="Odalys Harris service area map">
+            </iframe>
+        -->
+                <div class="map-placeholder" role="img" aria-label="Service area map placeholder">
+                    <p class="map-placeholder__label">Service Area Map<br>Replace with Google Maps Embed<br>[City,
+                        State] and Surrounding Areas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA  -->
+        <section class="cta-section" aria-label="Final call to action">
+            <div class="container container--narrow">
+                <span class="overline" style="color:var(--accent-light);">The First Step is Free</span>
+                <h2>Don't Wait to Reclaim<br>Your Space</h2>
+                <p>Every organized home starts with one conversation. Call us today or fill out the form above - we're
+                    ready when you are.</p>
+                <div class="btn-group" style="justify-content:center;">
+                    <a href="tel:+10000000000" class="btn btn--outline-light">Call [Phone Number]</a>
+                    <a href="#book" class="btn btn--outline-light">Fill Out the Form</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <p class="footer__brand-name">Odalys Harris</p>
+                    <span class="footer__brand-tagline">Designed for How You Live</span>
+                    <p class="footer__brand-desc">A home organization service rooted in simplicity, function, and
+                        personalized design - built for busy families, working couples, and elders across [City, State].
+                    </p>
+                    <a href="#book" class="btn btn--outline-light" style="margin-top:1rem;">Book a Consultation</a>
+                </div>
+                <div class="footer__col">
+                    <h5>Navigate</h5>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h5>More</h5>
+                    <ul class="footer__links">
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#book">Book a Consult</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h5>Contact</h5>
+                    <ul class="footer__links">
+                        <li><a href="tel:+10000000000">[Phone Number]</a></li>
+                        <li><a href="mailto:hello@odalysharris.com">[Email Address]</a></li>
+                        <li><span>Available by Appointment</span></li>
+                        <li><span>Serving [City, State]</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Odalys Harris. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+
+
+
+

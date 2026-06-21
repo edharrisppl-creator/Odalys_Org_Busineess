@@ -1,0 +1,13 @@
+﻿{
+    // Opens the site in Edge without attaching the VS Code browser debugger.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Open in Edge",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "Start-Process msedge -ArgumentList \"${workspaceFolder}\\index.html\"",
+            "cwd": "${workspaceFolder}"
+        }
+    ]
+}

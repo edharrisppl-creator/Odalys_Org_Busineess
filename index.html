@@ -1,0 +1,532 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Odalys Harris Home Organization - Transforming cluttered spaces into beautifully organized, functional homes for busy families, couples, and elders." />
+    <title>Odalys Harris - Home Organization | Designed for How You Live</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a class="sr-only" href="#main-content">Skip to main content</a>
+
+    <!-- NAVIGATION -->
+    <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav__inner">
+                <a href="index.html" class="nav__brand" aria-label="Odalys Harris Home - Homepage">
+                    <span class="nav__brand-name">Odalys Harris</span>
+                    <span class="nav__brand-tagline">Designed for How You Live</span>
+                </a>
+                <ul class="nav__links" role="list">
+                    <li><a href="index.html" class="nav__link active">Home</a></li>
+                    <li><a href="about.html" class="nav__link">About</a></li>
+                    <li><a href="services.html" class="nav__link">Services</a></li>
+                    <li><a href="gallery.html" class="nav__link">Gallery</a></li>
+                    <li><a href="pricing.html" class="nav__link">Pricing</a></li>
+                    <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
+                    <li><a href="faq.html" class="nav__link">FAQ</a></li>
+                </ul>
+                <a href="contact.html" class="btn btn--primary nav__cta">Book a Consult</a>
+                <button class="nav__toggle" id="nav-toggle" aria-label="Open navigation menu"
+                    aria-controls="mobile-menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="nav__mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+        <a href="index.html" class="nav__mobile-link">Home</a>
+        <a href="about.html" class="nav__mobile-link">About</a>
+        <a href="services.html" class="nav__mobile-link">Services</a>
+        <a href="gallery.html" class="nav__mobile-link">Gallery</a>
+        <a href="pricing.html" class="nav__mobile-link">Pricing</a>
+        <a href="testimonials.html" class="nav__mobile-link">Testimonials</a>
+        <a href="faq.html" class="nav__mobile-link">FAQ</a>
+        <a href="contact.html" class="nav__mobile-link">Book a Consult</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <main id="main-content">
+
+        <!-- HERO  -->
+        <section class="hero" aria-label="Hero">
+            <!--
+        HERO CAROUSEL
+        Replace each .hero-slide__ph div with an <img> tag:
+          <img src="images/Ai%20generated/after/pantry.jpeg" alt="Beautifully organized pantry" class="hero-slide__img" />
+        Recommended: 1600px x 700px per image, well-lit organized spaces
+        Slides: 1=Pantry, 2=Walk-in Closet, 3=Kitchen Cabinets, 4=Bathroom, 5=Bedroom Closet
+      -->
+            <div class="hero-carousel" id="hero-carousel" role="region" aria-label="Featured spaces carousel"
+                aria-live="polite">
+                <div class="hero-carousel__track" id="hero-carousel-track">
+
+                    <div class="hero-slide" aria-label="Slide 1 of 5: Pantry organization after photo">
+                        <img src="images/Ai%20generated/after/pantry.jpeg" alt="Organized pantry inspiration" class="hero-slide__img" />
+                    </div>
+
+                    <div class="hero-slide" aria-label="Slide 2 of 5: Organized dresser detail">
+                        <img src="images/Ai%20generated/after/closet.jpeg" alt="Organized closet inspiration" class="hero-slide__img" />
+                    </div>
+
+                    <div class="hero-slide" aria-label="Slide 3 of 5: Organized closet inspiration">
+                        <img src="images/Ai%20generated/after/After%20Kitchen%20Cabinet.jpeg" alt="Organized kitchen cabinet inspiration" class="hero-slide__img" />
+                    </div>
+
+                    <div class="hero-slide" aria-label="Slide 4 of 5: Organized bathroom storage">
+                        <img src="images/Ai%20generated/after/bathroom%20sink%20cabinet.jpeg" alt="Organized bathroom storage inspiration" class="hero-slide__img" />
+                    </div>
+
+                    <div class="hero-slide" aria-label="Slide 5 of 5: Organized drawer detail">
+                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Folded clothing arranged neatly in dresser drawers" class="hero-slide__img" />
+                    </div>
+
+                </div><!-- /hero-carousel__track -->
+
+                <!-- Prev / Next arrows -->
+                <button class="hero-carousel__arrow hero-carousel__arrow--prev" id="hero-prev"
+                    aria-label="Previous slide" aria-controls="hero-carousel">&#8592;</button>
+                <button class="hero-carousel__arrow hero-carousel__arrow--next" id="hero-next" aria-label="Next slide"
+                    aria-controls="hero-carousel">&#8594;</button>
+
+                <!-- Dot indicators -->
+                <div class="hero-carousel__dots" role="tablist" aria-label="Carousel slide indicators">
+                    <button class="hero-carousel__dot active" role="tab" aria-selected="true" aria-label="Go to slide 1"
+                        data-slide="0"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 2"
+                        data-slide="1"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 3"
+                        data-slide="2"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 4"
+                        data-slide="3"></button>
+                    <button class="hero-carousel__dot" role="tab" aria-selected="false" aria-label="Go to slide 5"
+                        data-slide="4"></button>
+                </div>
+
+            </div><!-- /hero-carousel -->
+
+            <div class="hero__overlay">
+                <div class="hero__content">
+                    <p class="hero__overline">Home Organization &amp; Design - [City, State]</p>
+                    <h1 class="hero__title">Designed<br>for How<br>You Live</h1>
+                    <p class="hero__subtitle">Transforming cluttered spaces into beautifully organized, functional homes
+                        - built around your life, your style, and your schedule.</p>
+                    <div class="hero__inline-quote">
+                        <p class="hero__inline-quote-text">I do not just organize your space - I design how you live and function in it.</p>
+                        <span class="hero__inline-quote-attr">Odalys Harris, Founder</span>
+                    </div>
+                    
+                    <div class="btn-group" style="justify-content: center;">
+                        <a href="contact.html" class="btn btn--outline-light">Book a Consultation</a>
+                        <a href="tel:+10000000000" class="btn btn--outline-light">Call Us Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT WE DO  -->
+        <section class="section" aria-labelledby="what-we-do-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">What We Do</span>
+                    <h2 id="what-we-do-heading">Purpose Over Clutter</h2>
+                    <div class="divider"></div>
+                    <p class="lead">We specialize in transforming the spaces you use most - pantries, closets, cabinets,
+                        kitchens, and bathrooms - into organized, beautiful environments that work for your lifestyle.
+                    </p>
+                </div>
+                <div class="grid-3">
+                    <div style="text-align:center; padding: var(--space-md);">
+                        <span class="overline" style="margin-bottom:.75rem;">01</span>
+                        <h3 style="font-size:1.35rem; margin-bottom:.75rem;">Tailored to You</h3>
+                        <p style="max-width:none;">Every project begins with understanding how you live. No two spaces -
+                            or clients - are the same.</p>
+                    </div>
+                    <div
+                        style="text-align:center; padding: var(--space-md); border-left:1px solid var(--border); border-right:1px solid var(--border);">
+                        <span class="overline" style="margin-bottom:.75rem;">01</span>
+                        <h3 style="font-size:1.35rem; margin-bottom:.75rem;">Function &amp; Beauty</h3>
+                        <p style="max-width:none;">Spaces should work hard and look stunning. We bring both together
+                            with a minimalist, luxury approach.</p>
+                    </div>
+                    <div style="text-align:center; padding: var(--space-md);">
+                        <span class="overline" style="margin-bottom:.75rem;">01</span>
+                        <h3 style="font-size:1.35rem; margin-bottom:.75rem;">Lasting Results</h3>
+                        <p style="max-width:none;">We design systems that are intuitive and easy to maintain - because
+                            your organized home should stay that way.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES PREVIEW  -->
+        <section class="section section--alt" aria-labelledby="services-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Our Specialties</span>
+                    <h2 id="services-heading">Spaces We Transform</h2>
+                    <div class="divider"></div>
+                    <p>From the pantry to the master closet, we handle the spaces that impact your daily routine the
+                        most.</p>
+                </div>
+                <div class="grid-4">
+
+                    <div class="service-card">
+                        <div class="service-card__media">
+                            <img src="images/Ai%20generated/after/After%20Pantry.jpeg" alt="Organized pantry inspiration with clear storage zones" />
+                        </div>
+                        <div style="padding: var(--space-sm);">
+                            <h3 style="font-size:1.2rem; margin-bottom:.5rem;">Pantries</h3>
+                            <p style="font-size:.875rem; max-width:none;">From spice collections to bulk goods -
+                                organized, labeled, and accessible.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__media">
+                            <img src="images/Ai%20generated/after/After%20Closet.jpeg" alt="Organized closet inspiration after a reset" />
+                        </div>
+                        <div style="padding: var(--space-sm);">
+                            <h3 style="font-size:1.2rem; margin-bottom:.5rem;">Closets</h3>
+                            <p style="font-size:.875rem; max-width:none;">Wardrobes and storage closets transformed into
+                                calm, curated spaces.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__media">
+                            <img src="images/Ai%20generated/after/After%20Kitchen%20Cabinet.jpeg" alt="Organized kitchen cabinet inspiration" />
+                        </div>
+                        <div style="padding: var(--space-sm);">
+                            <h3 style="font-size:1.2rem; margin-bottom:.5rem;">Kitchen Cabinets</h3>
+                            <p style="font-size:.875rem; max-width:none;">Systems that make meal prep faster and your
+                                kitchen a pleasure to use.</p>
+                        </div>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-card__media">
+                            <img src="images/Ai%20generated/after/After%20Medicine%20Cabinet.jpeg" alt="Organized bathroom cabinet inspiration" />
+                        </div>
+                        <div style="padding: var(--space-sm);">
+                            <h3 style="font-size:1.2rem; margin-bottom:.5rem;">Bathroom Cabinets</h3>
+                            <p style="font-size:.875rem; max-width:none;">Vanities and under-sink storage that are tidy,
+                                intentional, and easy to maintain.</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="text-center mt-md">
+                    <a href="services.html" class="btn btn--outline">View All Services</a>
+                </div>
+            </div>
+        </section>
+        <!-- REAL PROJECT STORY -->
+        <section class="section" aria-labelledby="real-work-heading">
+            <div class="container">
+                <div class="photo-story">
+                    <div class="photo-story__copy">
+                        <span class="overline">Real Homes, Real Resets</span>
+                        <h2 id="real-work-heading">From Overwhelming to Easy to Use</h2>
+                        <div class="divider divider--left"></div>
+                        <p class="lead">The best organizing work feels calm afterward because every choice has a reason.</p>
+                        <p>Odalys starts by seeing how the space is actually being used, then edits, sorts, and rebuilds the layout around daily routines. The result is a home that looks better, functions better, and is easier to keep that way.</p>
+                        <a href="gallery.html" class="btn btn--outline mt-sm">See the Transformations</a>
+                    </div>
+                    <div class="photo-story__grid" aria-label="Matched closet before and after photo story">
+                        <div class="photo-story__image photo-story__image--tall">
+                            <img src="images/Ai%20generated/before/Closet%20Before.jpg" alt="Closet before organization" />
+                        </div>
+                        <div class="photo-story__image">
+                            <img src="images/Ai%20generated/after/After%20Closet.jpeg" alt="Closet after organization" />
+                        </div>
+                        <div class="photo-story__note">
+                            <p><strong>Designed around real life.</strong> A matched before-and-after view shows how the same type of space can move from cluttered to calm, with clear zones and everyday access.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- THE PROCESS  -->
+        <section class="section" aria-labelledby="process-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">How It Works</span>
+                    <h2 id="process-heading">Our Five-Step Process</h2>
+                    <div class="divider"></div>
+                    <p>Every project follows the same proven path - from assessing what you have to designing the final,
+                        functional result.</p>
+                </div>
+                <div class="process-steps process-steps--5">
+                    <div class="process-step">
+                        <div class="process-step__number">01</div>
+                        <h4>Edit</h4>
+                        <p>We assess the space and identify what belongs - and what doesn't.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">02</div>
+                        <h4>Purge</h4>
+                        <p>Remove the excess. We help you let go of what's no longer serving you.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">03</div>
+                        <h4>Donate</h4>
+                        <p>Sort items for donation - giving usable belongings a second life in the community.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">04</div>
+                        <h4>Sort</h4>
+                        <p>Group remaining items by category, frequency of use, and the logic of your daily life.</p>
+                    </div>
+                    <div class="process-step">
+                        <div class="process-step__number">05</div>
+                        <h4>Organize</h4>
+                        <p>Place everything with intention - beautifully and functionally.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT PREVIEW  -->
+        <section class="section section--alt" aria-labelledby="about-preview-heading">
+            <div class="container">
+                <div class="about-split">
+                    <div class="about-image">
+                        <div class="image-panel image-panel--portrait" role="img" aria-label="Organized home office and storage inspiration">
+                            <img src="images/Ai%20generated/after/office%20space.jpeg" alt="Organized office and storage inspiration" class="image-fill" />
+                        </div>
+                    </div>
+                    <div class="about-content">
+                        <span class="overline">About Odalys</span>
+                        <h2 id="about-preview-heading">A Passion for Order, Built for Your Life</h2>
+                        <div class="divider divider--left"></div>
+                        <p class="lead">What started as a lifelong passion for keeping things organized and neat became
+                            a mission: to relieve busy people from the daily stress of maintaining order in their homes.
+                        </p>
+                        <p>Odalys Harris brings a clean, sleek aesthetic and a deeply personalized approach to every
+                            project. The belief is simple - your home should work for you, not against you.</p>
+                        <p>Serving busy families, working couples, and elders across [City, State], Odalys designs
+                            spaces that look beautiful and function effortlessly - regardless of your schedule.</p>
+                        <a href="about.html" class="btn btn--primary mt-sm">Our Story</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INSPIRATION / MOOD BOARD  -->
+        <section class="section" aria-labelledby="moodboard-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Our Aesthetic</span>
+                    <h2 id="moodboard-heading">Minimalist - Luxury - Cozy</h2>
+                    <div class="divider"></div>
+                    <p>Clean lines, warm neutrals, and thoughtful details - spaces that feel as good as they look.</p>
+                </div>
+                <!--
+          MOOD BOARD PLACEHOLDERS
+          Replace each .moodboard-item__inner div with an <img> tag
+          showing curated inspiration photos (organized spaces, textures, materials)
+        -->
+                <div class="moodboard-grid" role="img" aria-label="Mood board - brand aesthetic inspiration images">
+                    <div class="moodboard-item">
+                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%201.jpeg" alt="Folded clothing organized in a dresser drawer" />
+                    </div>
+                    <div class="moodboard-item">
+                        <img src="images/Ai%20generated/after/After%20Pantry.jpeg" alt="Organized pantry shelf with containers" />
+                    </div>
+                    <div class="moodboard-item">
+                        <img src="images/Ai%20generated/after/office%20space.jpeg" alt="Minimal organized office inspiration" />
+                    </div>
+                    <div class="moodboard-item">
+                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Organized clothing drawer detail" />
+                    </div>
+                    <div class="moodboard-item">
+                        <img src="images/Ai%20generated/after/bathroom%20sink%20cabinet.jpeg" alt="Organized bathroom cabinet inspiration" />
+                    </div>
+                    <div class="moodboard-item">
+                        <img src="images/Ai%20generated/after/pantry.jpeg" alt="Organized pantry inspiration" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS PREVIEW  -->
+        <section class="section section--alt" aria-labelledby="testimonials-heading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="overline">Client Stories</span>
+                    <h2 id="testimonials-heading">What Clients Are Saying</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="testimonials-grid">
+
+                    <div class="testimonial">
+                        <div class="testimonial__stars" aria-label="5 out of 5 stars">5 stars</div>
+                        <span class="testimonial__quote" aria-hidden="true">"</span>
+                        <p class="testimonial__text">Odalys completely transformed our pantry. I used to dread opening
+                            that door - now it's my favorite part of the kitchen. Everything has a place and it actually
+                            stays that way.</p>
+                        <p class="testimonial__author">[Client Name]</p>
+                        <p class="testimonial__detail">[City, State] - Pantry Organization</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="testimonial__stars" aria-label="5 out of 5 stars">5 stars</div>
+                        <span class="testimonial__quote" aria-hidden="true">"</span>
+                        <p class="testimonial__text">As a working couple, we never had time to deal with the clutter.
+                            Odalys came in, understood exactly how we use our space, and designed a system that fits our
+                            life perfectly.</p>
+                        <p class="testimonial__author">[Client Name]</p>
+                        <p class="testimonial__detail">[City, State] - Master Closet</p>
+                    </div>
+
+                    <div class="testimonial">
+                        <div class="testimonial__stars" aria-label="5 out of 5 stars">5 stars</div>
+                        <span class="testimonial__quote" aria-hidden="true">"</span>
+                        <p class="testimonial__text">I'm in my 70s and I'd been putting this off for years. Odalys was
+                            patient, thoughtful, and made the whole process easy. My bathroom cabinets look incredible
+                            now.</p>
+                        <p class="testimonial__author">[Client Name]</p>
+                        <p class="testimonial__detail">[City, State] - Bathroom Organization</p>
+                    </div>
+
+                </div>
+                <div class="text-center mt-md">
+                    <a href="testimonials.html" class="btn btn--outline">Read More Stories</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- IDEAL CLIENTS  -->
+        <section class="section" aria-labelledby="clients-heading">
+            <div class="container container--narrow text-center">
+                <span class="overline">Who We Serve</span>
+                <h2 id="clients-heading">Built for Busy Lives</h2>
+                <div class="divider"></div>
+                <p class="lead" style="margin: 0 auto var(--space-md);">Whether you're a family that never seems to
+                    catch up, a couple juggling demanding careers, or an elder ready to simplify - we're here for you.
+                </p>
+                <div class="grid-3" style="margin-top:var(--space-md); text-align:center;">
+                    <div style="padding:var(--space-md); border:1px solid var(--border); background:var(--white);">
+                        <span class="overline" style="margin-bottom:.75rem;">Audience 01</span>
+                        <h4 style="margin-bottom:.75rem;">Busy Families</h4>
+                        <p style="max-width:none; font-size:.9rem;">Constant activity means constant clutter. We build
+                            systems that even the kids can follow.</p>
+                    </div>
+                    <div style="padding:var(--space-md); border:1px solid var(--border); background:var(--white);">
+                        <span class="overline" style="margin-bottom:.75rem;">Audience 02</span>
+                        <h4 style="margin-bottom:.75rem;">Working Couples</h4>
+                        <p style="max-width:none; font-size:.9rem;">Long days deserve a home that's a sanctuary, not
+                            another task. We handle the details.</p>
+                    </div>
+                    <div style="padding:var(--space-md); border:1px solid var(--border); background:var(--white);">
+                        <span class="overline" style="margin-bottom:.75rem;">Audience 03</span>
+                        <h4 style="margin-bottom:.75rem;">Elders</h4>
+                        <p style="max-width:none; font-size:.9rem;">Simplifying your home makes daily life easier,
+                            safer, and more enjoyable. We work at your pace.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA  -->
+        <section class="cta-section" aria-label="Call to action">
+            <div class="container container--narrow">
+                <span class="overline" style="color:var(--accent-light);">Ready to Get Started?</span>
+                <h2>Your Organized Home<br>Is One Call Away</h2>
+                <p>Spaces don't have to be overwhelming. Let's talk about what's possible in yours.</p>
+                <div class="btn-group" style="justify-content:center;">
+                    <a href="contact.html" class="btn btn--outline-light">Book a Consultation</a>
+                    <a href="tel:+10000000000" class="btn btn--outline-light">Call&nbsp;[Phone Number]</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" aria-label="Site footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <p class="footer__brand-name">Odalys Harris</p>
+                    <span class="footer__brand-tagline">Designed for How You Live</span>
+                    <p class="footer__brand-desc">A home organization service rooted in simplicity, function, and
+                        personalized design - built for busy families, working couples, and elders across [City, State].
+                    </p>
+                    <a href="contact.html" class="btn btn--outline-light" style="margin-top:1rem;">Book a
+                        Consultation</a>
+                </div>
+                <div class="footer__col">
+                    <h5>Navigate</h5>
+                    <ul class="footer__links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h5>More</h5>
+                    <ul class="footer__links">
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="contact.html">Book a Consult</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h5>Contact</h5>
+                    <ul class="footer__links">
+                        <li><a href="tel:+10000000000">[Phone Number]</a></li>
+                        <li><a href="mailto:hello@odalysharris.com">[Email Address]</a></li>
+                        <li><span>Available by Appointment</span></li>
+                        <li><span>Serving [City, State]</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copyright">&copy; 2026 Odalys Harris. All rights reserved.</p>
+                <nav class="footer__legal" aria-label="Legal links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </nav>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
