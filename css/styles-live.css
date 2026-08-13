@@ -3322,6 +3322,72 @@ body.gallery-lightbox-open {
   }
 }
 
+
+/* Gallery closet photos: preserve the full original frame instead of cropping tall closet shots. */
+.gallery-grid--closets .before-after__ph {
+  aspect-ratio: 3 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f1c19;
+}
+
+.gallery-grid--closets .before-after__img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: contain;
+  background-color: #1f1c19;
+}
+
+.gallery-lightbox {
+  align-items: center;
+  overflow: hidden;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.gallery-lightbox__inner {
+  width: min(96vw, 1440px);
+  height: min(94svh, 980px);
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  margin: 0 auto;
+}
+
+.gallery-lightbox__img {
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: none;
+  min-height: 0;
+  object-fit: contain;
+  background-color: #1f1c19;
+}
+
+.gallery-lightbox__caption {
+  justify-self: center;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid--closets .before-after__ph,
+  .gallery-grid--closets .before-after__img {
+    aspect-ratio: auto;
+  }
+
+  .gallery-grid--closets .before-after__ph {
+    min-height: min(82svh, 620px);
+  }
+
+  .gallery-lightbox {
+    overflow: hidden;
+  }
+
+  .gallery-lightbox__inner {
+    width: calc(100vw - 1rem);
+    height: calc(100svh - 1rem);
+  }
+}
 /* Full-width, more readable header/nav */
 :root {
   --nav-height: 72px;
