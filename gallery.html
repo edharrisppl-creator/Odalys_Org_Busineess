@@ -5,15 +5,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Before and after gallery - real home organization transformations by Odalys Harris. Pantries, closets, kitchen and bathroom cabinets." />
-    <title>Gallery | Odalys Harris - Home Organization</title>
+        content="Explore Declutter for Structure before-and-after closet and dresser organization projects, with pantry and kitchen photography coming soon." />
+    <title>Project Gallery | Declutter for Structure</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
         rel="stylesheet" />
     <link rel="stylesheet" href="css/styles-live.css" />
-    <!-- Gallery page: black & cream palette only, no red accents -->
+    <!-- Gallery content uses a black-and-cream palette; the shared footer keeps the brand's rose accents. -->
     <style>
         /* Override accent variables for gallery page */
         :root {
@@ -22,7 +22,7 @@
             --accent-pale: #F0EDE8;
         }
 
-        /* Before label uses dark background already; After label - use dark instead of accent */
+        /* The Before and After labels use the same dark neutral. */
         .before-after__label--after {
             background-color: #2C2A27;
         }
@@ -33,7 +33,7 @@
             color: #6B6560;
         }
 
-        /* Overline, divider, links - neutral */
+        /* Neutral overlines, dividers, and links. */
         .overline {
             color: #2C2A27;
         }
@@ -46,7 +46,7 @@
             color: #2C2A27 !important;
         }
 
-        /* Moodboard items - cream tones */
+        /* Cream-toned supporting elements. */
         .moodboard-item {
             background-color: #F0EDE8;
         }
@@ -79,14 +79,97 @@
             color: #E8E1D9;
         }
 
-        /* Footer overline */
+        /* Preserve the shared branded footer accent. */
         .footer .overline {
-            color: #9B958F;
+            color: var(--footer-accent);
+        }
+
+        .gallery-category__header {
+            display: grid;
+            grid-template-columns: minmax(240px, 0.75fr) minmax(280px, 1fr);
+            gap: 2rem 6rem;
+            align-items: end;
+            margin-bottom: 3.5rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--border-mid);
+        }
+
+        .gallery-category__header .overline {
+            grid-column: 1 / -1;
+        }
+
+        .gallery-category__header h2 {
+            font-size: clamp(3rem, 6vw, 5.5rem);
+            line-height: 0.95;
+        }
+
+        .gallery-category__header p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        .gallery-category__header--secondary {
+            margin-top: clamp(6rem, 12vw, 10rem);
+        }
+
+        .gallery-coming-soon__inner {
+            position: relative;
+            overflow: hidden;
+            padding: clamp(4rem, 9vw, 8rem);
+            background: var(--accent-pale);
+            color: var(--text-primary);
+            text-align: center;
+        }
+
+        .gallery-coming-soon__inner::before,
+        .gallery-coming-soon__inner::after {
+            position: absolute;
+            width: min(38vw, 440px);
+            aspect-ratio: 1;
+            border: 1px solid rgba(139, 62, 82, 0.16);
+            border-radius: 50%;
+            content: "";
+        }
+
+        .gallery-coming-soon__inner::before {
+            top: -45%;
+            left: -10%;
+        }
+
+        .gallery-coming-soon__inner::after {
+            right: -10%;
+            bottom: -50%;
+        }
+
+        .gallery-coming-soon__inner .overline {
+            color: var(--accent);
+        }
+
+        .gallery-coming-soon__inner h2 {
+            position: relative;
+            max-width: 800px;
+            margin: 0.6rem auto 1.25rem;
+            font-size: clamp(3rem, 7vw, 6.5rem);
+            line-height: 0.9;
+        }
+
+        .gallery-coming-soon__inner p {
+            position: relative;
+            max-width: 640px;
+            margin: 0 auto 2rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 760px) {
+            .gallery-category__header {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
         }
     </style>
 </head>
 
-<body>
+<body class="page-gallery">
 
     <a class="sr-only" href="#main-content">Skip to main content</a>
 
@@ -94,8 +177,8 @@
     <nav class="nav" id="site-nav" aria-label="Main navigation">
         <div class="container">
             <div class="nav__inner">
-                <a href="index.html" class="nav__brand" aria-label="Odalys Harris Home">
-                    <span class="nav__brand-name">Odalys Harris</span>
+                <a href="index.html" class="nav__brand" aria-label="Declutter for Structure homepage">
+                    <span class="nav__brand-name">Declutter for Structure</span>
                     <span class="nav__brand-tagline">Designed for How You Live</span>
                 </a>
                 <ul class="nav__links" role="list">
@@ -104,8 +187,6 @@
                     <li><a href="services.html" class="nav__link">Services</a></li>
                     <li><a href="gallery.html" class="nav__link active">Gallery</a></li>
                     <li><a href="pricing.html" class="nav__link">Pricing</a></li>
-                    <li><a href="testimonials.html" class="nav__link">Testimonials</a></li>
-                    <li><a href="faq.html" class="nav__link">FAQ</a></li>
                 </ul>
                 <a href="contact.html" class="btn btn--primary nav__cta">Book a Consult</a>
                 <button class="nav__toggle" id="nav-toggle" aria-label="Open navigation menu"
@@ -122,8 +203,6 @@
         <a href="services.html" class="nav__mobile-link">Services</a>
         <a href="gallery.html" class="nav__mobile-link">Gallery</a>
         <a href="pricing.html" class="nav__mobile-link">Pricing</a>
-        <a href="testimonials.html" class="nav__mobile-link">Testimonials</a>
-        <a href="faq.html" class="nav__mobile-link">FAQ</a>
         <a href="contact.html" class="nav__mobile-link">Book a Consult</a>
     </div>
 
@@ -134,20 +213,20 @@
                 <section class="hero hero--page" aria-label="Before &amp; After Gallery page header">
             <div class="hero-carousel" id="hero-carousel" role="region" aria-label="Featured spaces carousel" aria-live="polite">
                 <div class="hero-carousel__track" id="hero-carousel-track">
-                    <div class="hero-slide" aria-label="Slide 1 of 5: Pantry organization">
-                        <img src="images/Odalys%20After%20Originals/pantry%20after.jpeg" alt="Pantry after organization by Odalys Harris" class="hero-slide__img" />
+                    <div class="hero-slide" aria-label="Slide 1 of 5: Closet organization">
+                        <img src="images/Odalys%20After%20Originals/Small_Closet_After3.jpeg" alt="Closet after organization by Odalys Harris" class="hero-slide__img" />
                     </div>
-                    <div class="hero-slide" aria-label="Slide 2 of 5: Small closet organization">
-                        <img src="images/Odalys%20After%20Originals/Small_Closet_After3.jpeg" alt="Small closet after organization by Odalys Harris" class="hero-slide__img" />
+                    <div class="hero-slide" aria-label="Slide 2 of 5: Dresser drawer organization">
+                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Dresser drawers organized by category" class="hero-slide__img" />
                     </div>
-                    <div class="hero-slide" aria-label="Slide 3 of 5: Original drawer detail">
-                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Original organized dresser drawer detail" class="hero-slide__img" />
+                    <div class="hero-slide" aria-label="Slide 3 of 5: Walk-in closet organization">
+                        <img src="images/Odalys%20After%20Originals/Odalys%20Closet%20after.jpeg" alt="Walk-in closet after organization by Odalys Harris" class="hero-slide__img" />
                     </div>
-                    <div class="hero-slide" aria-label="Slide 4 of 5: Small closet reset">
-                        <img src="images/Odalys%20After%20Originals/Small%20Closet%20After%202.png" alt="Small closet after organization with labeled bins" class="hero-slide__img" />
+                    <div class="hero-slide" aria-label="Slide 4 of 5: Closet reset">
+                        <img src="images/Odalys%20After%20Originals/Small%20Closet%20After%202.png" alt="Closet after organization with labeled bins" class="hero-slide__img" />
                     </div>
-                    <div class="hero-slide" aria-label="Slide 5 of 5: Closet project detail">
-                        <img src="images/Odalys%20After%20Originals/Odalys%20Closet%20after.jpeg" alt="Closet after organization by Odalys Harris" class="hero-slide__img" />
+                    <div class="hero-slide" aria-label="Slide 5 of 5: Dresser detail">
+                        <img src="images/Odalys%20After%20Originals/Dresser%20Draw%20After.jpeg" alt="Folded clothing organized in a dresser drawer" class="hero-slide__img" />
                     </div>
                 </div>
 
@@ -167,9 +246,9 @@
                 <div class="hero__content">
                     <p class="hero__overline">Our Work</p>
                     <h1 class="hero__title">Before &amp; After Gallery</h1>
-                    <p class="hero__subtitle">Real transformations. Real spaces. See what is possible when organization meets intentional design.</p>
+                    <p class="hero__subtitle">Real closets and dressers, organized for clearer access and easier daily routines.</p>
                     <div class="hero__inline-quote hero__inline-quote--note">
-                        <p class="hero__inline-note"><strong>Original project photos.</strong> Browse Odalys's pantry, closet, and dresser transformations with real before-and-after views from client spaces.</p>
+                        <p class="hero__inline-note"><strong>Original project photos.</strong> Browse documented closet and dresser transformations from client spaces. Pantry and kitchen photography will be added as new projects are completed.</p>
                     </div>
                 </div>
             </div></section>
@@ -177,48 +256,27 @@
         <!-- GALLERY PROJECTS -->
         <div class="section section--sm">
             <div class="container">
-                <div class="gallery-section-heading">
-                    <h3>Pantry Transformation</h3>
-                </div>
-                <div class="gallery-grid" aria-label="Pantry before and after transformation">
+                <header class="gallery-category__header">
+                    <span class="overline">Collection One</span>
+                    <h2>Closets</h2>
+                    <p>Reach-in and walk-in closets shaped around visibility, access, and the way each wardrobe is actually used.</p>
+                </header>
+                <div class="gallery-grid gallery-grid--closets" aria-label="Closet before and after transformations">
                     <div class="before-after">
                         <div class="before-after__header">
                             <div class="before-after__label">Before</div>
                             <div class="before-after__label before-after__label--after">After</div>
                         </div>
                         <div class="before-after__images">
-                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Pantry before organization">
-                                <img src="images/Odalys%20Before%20Originals/pantry%20before.png" alt="Pantry before organization" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Closet before organization">
+                                <img src="images/Odalys%20Before%20Originals/Small%20Closet%20Before%202.jpeg" alt="Closet before organization" class="before-after__img" />
                             </div>
-                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Pantry after organization">
-                                <img src="images/Odalys%20After%20Originals/pantry%20after.jpeg" alt="Pantry after organization by Odalys Harris" class="before-after__img" />
-                            </div>
-                        </div>
-                        <div class="before-after__caption">
-                            <p>Pantry Organization - original matching project photos</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="gallery-section-heading">
-                    <h3>Small Closet Transformations</h3>
-                </div>
-                <div class="gallery-grid gallery-grid--closets" aria-label="Small closet before and after transformations">
-                    <div class="before-after">
-                        <div class="before-after__header">
-                            <div class="before-after__label">Before</div>
-                            <div class="before-after__label before-after__label--after">After</div>
-                        </div>
-                        <div class="before-after__images">
-                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Small closet before organization">
-                                <img src="images/Odalys%20Before%20Originals/Small%20Closet%20Before%202.jpeg" alt="Small closet before organization" class="before-after__img" />
-                            </div>
-                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Small closet after organization">
-                                <img src="images/Odalys%20After%20Originals/Small%20Closet%20After%202.png" alt="Small closet after organization by Odalys Harris" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Closet after organization">
+                                <img src="images/Odalys%20After%20Originals/Small%20Closet%20After%202.png" alt="Closet after organization by Odalys Harris" class="before-after__img" />
                             </div>
                         </div>
                         <div class="before-after__caption">
-                            <p>Small Closet Organization - original matching project photos</p>
+                            <p>Closet organization: original matching project photos.</p>
                         </div>
                     </div>
 
@@ -228,15 +286,15 @@
                             <div class="before-after__label before-after__label--after">After</div>
                         </div>
                         <div class="before-after__images">
-                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Small closet before organization">
-                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before2.jpeg" alt="Small closet before organization" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Closet before organization">
+                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before2.jpeg" alt="Closet before organization" class="before-after__img" />
                             </div>
-                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Small closet after organization">
-                                <img src="images/Odalys%20After%20Originals/Small_Closet_After2.jpeg" alt="Small closet after organization by Odalys Harris" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Closet after organization">
+                                <img src="images/Odalys%20After%20Originals/Small_Closet_After2.jpeg" alt="Closet after organization by Odalys Harris" class="before-after__img" />
                             </div>
                         </div>
                         <div class="before-after__caption">
-                            <p>Small Closet Reset - original matching project photos</p>
+                            <p>Closet reset: original matching project photos.</p>
                         </div>
                     </div>
 
@@ -246,15 +304,15 @@
                             <div class="before-after__label before-after__label--after">After</div>
                         </div>
                         <div class="before-after__images">
-                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Small closet before organization">
-                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before3.jpeg" alt="Small closet before organization" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Closet before organization">
+                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before3.jpeg" alt="Closet before organization" class="before-after__img" />
                             </div>
-                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Small closet after organization">
-                                <img src="images/Odalys%20After%20Originals/Small_Closet_After3.jpeg" alt="Small closet after organization by Odalys Harris" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Closet after organization">
+                                <img src="images/Odalys%20After%20Originals/Small_Closet_After3.jpeg" alt="Closet after organization by Odalys Harris" class="before-after__img" />
                             </div>
                         </div>
                         <div class="before-after__caption">
-                            <p>Small Closet Refresh - original matching project photos</p>
+                            <p>Closet refresh: original matching project photos.</p>
                         </div>
                     </div>
 
@@ -264,115 +322,82 @@
                             <div class="before-after__label before-after__label--after">After</div>
                         </div>
                         <div class="before-after__images">
-                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Small closet before organization">
-                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before4.jpeg" alt="Small closet before organization" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Closet before organization">
+                                <img src="images/Odalys%20Before%20Originals/Small_Closet_Before4.jpeg" alt="Closet before organization" class="before-after__img" />
                             </div>
-                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Small closet after organization">
-                                <img src="images/Odalys%20After%20Originals/Small_Closet_After4.jpeg" alt="Small closet after organization by Odalys Harris" class="before-after__img" />
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Closet after organization">
+                                <img src="images/Odalys%20After%20Originals/Small_Closet_After4.jpeg" alt="Closet after organization by Odalys Harris" class="before-after__img" />
                             </div>
                         </div>
                         <div class="before-after__caption">
-                            <p>Small Closet Edit - original matching project photos</p>
+                            <p>Closet edit: original matching project photos.</p>
                         </div>
                     </div>
                 </div>
 
-                <div class="gallery-section-heading">
-                    <h3>Original Project Details</h3>
-                </div>
-                <div class="grid-3" aria-label="Original project detail photos">
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20Before%20Originals/walk-in%20closet%20before.jpeg" alt="Walk-in closet before organization" />
+                <header class="gallery-category__header gallery-category__header--secondary">
+                    <span class="overline">Collection Two</span>
+                    <h2>Vanities / Dressers</h2>
+                    <p>Drawer systems that make clothing and personal items visible, separated, and easier to return after use.</p>
+                </header>
+                <div class="gallery-grid gallery-grid--closets" aria-label="Dresser drawer before and after transformations">
+                    <div class="before-after">
+                        <div class="before-after__header">
+                            <div class="before-after__label">Before</div>
+                            <div class="before-after__label before-after__label--after">After</div>
                         </div>
-                        <div class="project-tile__body">
-                            <h4>Walk-In Closet</h4>
-                            <p>Original side-angle before photo from a real closet reset.</p>
+                        <div class="before-after__images">
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Dresser drawers before organization">
+                                <img src="images/Odalys%20Before%20Originals/dresser%202%20before%201.jpeg" alt="Dresser drawers before organization" class="before-after__img" />
+                            </div>
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Dresser drawers after organization">
+                                <img src="images/Odalys%20After%20Originals/dresser%202%20after%201.jpeg" alt="Dresser drawers after organization by Odalys Harris" class="before-after__img" />
+                            </div>
                         </div>
+                        <div class="before-after__caption"><p>Dresser edit: clothing grouped for simple daily access.</p></div>
                     </div>
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20After%20Originals/Odalys%20Closet%20after.jpeg" alt="Closet after organization by Odalys Harris" />
+
+                    <div class="before-after">
+                        <div class="before-after__header">
+                            <div class="before-after__label">Before</div>
+                            <div class="before-after__label before-after__label--after">After</div>
                         </div>
-                        <div class="project-tile__body">
-                            <h4>Closet Reset</h4>
-                            <p>Original after photo showing a cleaner daily-use system.</p>
+                        <div class="before-after__images">
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Dresser contents before organization">
+                                <img src="images/Odalys%20Before%20Originals/dresser%202%20before%202.jpeg" alt="Dresser contents before organization" class="before-after__img" />
+                            </div>
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Dresser contents after organization">
+                                <img src="images/Odalys%20After%20Originals/dresser%202%20after%202.jpeg" alt="Dresser contents folded and organized by type" class="before-after__img" />
+                            </div>
                         </div>
+                        <div class="before-after__caption"><p>Drawer reset: categories defined and folded pieces kept visible.</p></div>
                     </div>
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20After%20Originals/Dresser%20Draw%20After.jpeg" alt="Organized dresser drawer after organization" />
+
+                    <div class="before-after">
+                        <div class="before-after__header">
+                            <div class="before-after__label">Before</div>
+                            <div class="before-after__label before-after__label--after">After</div>
                         </div>
-                        <div class="project-tile__body">
-                            <h4>Dresser Detail</h4>
-                            <p>Original after photo showing a folded clothing system.</p>
+                        <div class="before-after__images">
+                            <div class="before-after__ph before-after__ph--before" role="img" aria-label="Dresser storage before organization">
+                                <img src="images/Odalys%20Before%20Originals/dresser%202%20before%203.jpeg" alt="Dresser storage before organization" class="before-after__img" />
+                            </div>
+                            <div class="before-after__ph before-after__ph--after" role="img" aria-label="Dresser storage after organization">
+                                <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Dresser storage after organization by Odalys Harris" class="before-after__img" />
+                            </div>
                         </div>
-                    </div>
-                </div>
-                <div class="grid-3" aria-label="Additional original project photos">
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20Before%20Originals/small%20closet%20before.jpeg" alt="Small closet before organization" />
-                        </div>
-                        <div class="project-tile__body">
-                            <h4>Small Closet</h4>
-                            <p>Before view showing the kind of space Odalys can simplify.</p>
-                        </div>
-                    </div>
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20Before%20Originals/dresser%20before.jpeg" alt="Dresser before organization" />
-                        </div>
-                        <div class="project-tile__body">
-                            <h4>Dresser Reset</h4>
-                            <p>Original project angle before editing and drawer systems.</p>
-                        </div>
-                    </div>
-                    <div class="project-tile">
-                        <div class="project-tile__image">
-                            <img src="images/Odalys%20After%20Originals/dresser%202%20after%202.jpeg" alt="Organized dresser drawer after organization" />
-                        </div>
-                        <div class="project-tile__body">
-                            <h4>Dresser Reset</h4>
-                            <p>Original after photo with folded clothing grouped by type.</p>
-                        </div>
+                        <div class="before-after__caption"><p>Dresser detail: an orderly layout that supports the routine.</p></div>
                     </div>
                 </div>
             </div>
         </div>
-        <section class="section section--alt" aria-labelledby="inspiration-heading">
+        <section class="section section--alt gallery-coming-soon" aria-labelledby="pantry-kitchen-heading">
             <div class="container">
-                <div class="section-header">
-                    <span class="overline">The Aesthetic</span>
-                    <h2 id="inspiration-heading">Our Design Inspiration</h2>
-                    <div class="divider"></div>
-                    <p>The Odalys Harris aesthetic - minimalist, luxurious, and warm. Every space we organize is guided
-                        by this visual language.</p>
-                </div>
-                <!--
-          MOOD BOARD PLACEHOLDERS
-          Replace each inner div with an <img> tag showing curated inspiration images
-          (neutral organized spaces, textures, materials, tones)
-        -->
-                <div class="moodboard-grid" role="img" aria-label="Brand aesthetic mood board">
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20After%20Originals/dresser%202%20after%204.jpeg" alt="Organized drawer detail from a real project" />
-                    </div>
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20After%20Originals/pantry%20after.jpeg" alt="Pantry after organization by Odalys Harris" />
-                    </div>
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20After%20Originals/Small_Closet_After2.jpeg" alt="Small closet after organization by Odalys Harris" />
-                    </div>
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20Before%20Originals/walk-in%20closet%20(alt%20view)%20before.jpeg" alt="Walk-in closet before angle from a real project" />
-                    </div>
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20After%20Originals/Small_Closet_After4.jpeg" alt="Small closet after organization by Odalys Harris" />
-                    </div>
-                    <div class="moodboard-item">
-                        <img src="images/Odalys%20After%20Originals/Odalys%20Closet%20after.jpeg" alt="Closet after organization by Odalys Harris" />
-                    </div>
+                <div class="gallery-coming-soon__inner">
+                    <span class="overline">Collection Three</span>
+                    <h2 id="pantry-kitchen-heading">Pantry / Kitchen</h2>
+                    <p>Project images are coming soon. Future additions will show food storage, cabinet, drawer, and kitchen-zone transformations using original client photography.</p>
+                    <a href="services.html#current-services-heading" class="btn btn--primary">Explore Pantry and Kitchen Services</a>
                 </div>
             </div>
         </section>
@@ -384,11 +409,9 @@
         <div class="container">
             <div class="footer__grid">
                 <div>
-                    <p class="footer__brand-name">Odalys Harris</p>
+                    <p class="footer__brand-name">Declutter for Structure</p>
                     <span class="footer__brand-tagline">Designed for How You Live</span>
-                    <p class="footer__brand-desc">A home organization service rooted in simplicity, function, and
-                        personalized design - built for busy families, working couples, and elders across [City, State].
-                    </p>
+                    <p class="footer__brand-desc">Owner-led home organization and space transformation for Miami-Dade, Broward, and Palm Beach counties, with travel considered for select projects.</p>
                 </div>
                 <div class="footer__col">
                     <h5>Navigate</h5>
@@ -403,8 +426,6 @@
                 <div class="footer__col">
                     <h5>More</h5>
                     <ul class="footer__links">
-                        <li><a href="testimonials.html">Testimonials</a></li>
-                        <li><a href="faq.html">FAQ</a></li>
                         <li><a href="contact.html">Contact</a></li>
                         <li><a href="contact.html">Book a Consult</a></li>
                     </ul>
@@ -412,15 +433,15 @@
                 <div class="footer__col">
                     <h5>Contact</h5>
                     <ul class="footer__links">
-                        <li><a href="tel:+10000000000">[Phone Number]</a></li>
-                        <li><a href="mailto:hello@odalysharris.com">[Email Address]</a></li>
+                        <li><a href="contact.html#quote">Request a Quote</a></li>
+                        <li><a href="contact.html#book">Book a Consultation</a></li>
                         <li><span>Available by Appointment</span></li>
-                        <li><span>Serving [City, State]</span></li>
+                        <li><span>Serving South Florida</span></li>
                     </ul>
                 </div>
             </div>
             <div class="footer__bottom">
-                <p class="footer__copyright">&copy; 2026 Odalys Harris. All rights reserved.</p>
+                <p class="footer__copyright">&copy; 2026 Declutter for Structure. All rights reserved.</p>
                 <nav class="footer__legal" aria-label="Legal links">
                     <a href="#">Privacy Policy</a>
                     <a href="#">Terms of Service</a>
