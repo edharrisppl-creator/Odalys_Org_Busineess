@@ -8754,3 +8754,19 @@ button {
   .footer__brand-desc { grid-column: 1 / -1; margin-top: 0.65rem; max-width: none; }
   .footer__logo-link { grid-row: 1 / span 2; }
 }
+
+/* Keep navigation links compact instead of inheriting a vertical flex stack. */
+.footer__grid > .footer__col:nth-child(2) .footer__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem 1rem;
+}
+
+@media (max-width: 640px) {
+  .footer__grid > .footer__col:nth-child(2) .footer__links {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.25rem;
+  }
+}
