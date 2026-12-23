@@ -8666,3 +8666,65 @@ button {
 
   .footer__legal { flex-wrap: wrap; }
 }
+
+/* Let the photo pair shrink within its column instead of clipping the note. */
+.photo-story__grid {
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.2fr);
+}
+
+@media (max-width: 640px) {
+  .photo-story__grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Touch layouts show each principle directly rather than relying on hover. */
+@media (max-width: 1100px) {
+  .principle-constellation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    min-height: 0;
+    height: auto;
+    padding: 0;
+  }
+
+  .principle-constellation__center,
+  .principle-orbit { display: none; }
+
+  .principle {
+    position: static;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    width: auto;
+    height: auto;
+    min-height: 0;
+    padding: 1.25rem;
+    transform: none;
+    border: 1px solid var(--border-mid);
+  }
+
+  .principle::before,
+  .principle__content::before { content: none; }
+
+  .principle .principle__content {
+    position: static;
+    inset: auto;
+    width: auto;
+    min-width: 0;
+    flex: 1;
+    margin: 0;
+    padding: 0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: none;
+    text-align: left;
+    pointer-events: auto;
+    background: none;
+    box-shadow: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .principle-constellation { grid-template-columns: minmax(0, 1fr); }
+}
