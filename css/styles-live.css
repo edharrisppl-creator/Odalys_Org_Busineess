@@ -8483,3 +8483,100 @@ button {
     height: 36px;
   }
 }
+
+/* Display the supplied logo in a circular frame at every brand placement. */
+.nav__logo,
+.footer__logo,
+.home-manifesto__logo img {
+  border-radius: 50%;
+  background-color: #090806;
+}
+
+.home-manifesto__logo {
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+/* Keep brand artwork and editorial copy in separate layout tracks. */
+.home-manifesto .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(220px, 25vw, 360px);
+  gap: 0 3rem;
+  align-items: center;
+}
+
+.home-manifesto .overline,
+.home-manifesto h2,
+.home-manifesto__footer {
+  grid-column: 1;
+}
+
+.home-manifesto__logo {
+  position: static;
+  grid-column: 2;
+  grid-row: 1 / span 3;
+  width: 100%;
+  margin: 0;
+  transform: none;
+}
+
+.founder-story {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(2rem, 4vw, 4rem);
+}
+
+.founder-story .founder-portrait,
+.founder-story__copy {
+  grid-column: auto;
+  grid-row: auto;
+  margin: 0;
+}
+
+@media (max-width: 1100px) {
+  .home-manifesto .container {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-manifesto__logo {
+    grid-column: 1;
+    grid-row: 1;
+    width: min(260px, 65vw);
+    margin: 0 auto 2.5rem;
+  }
+
+  .home-manifesto .overline { grid-row: 2; }
+  .home-manifesto h2 { grid-row: 3; }
+  .home-manifesto__footer { grid-row: 4; }
+
+  .founder-story {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .founder-story .founder-portrait {
+    width: min(100%, 520px);
+    margin-inline: auto;
+  }
+
+  .founder-story__copy {
+    margin: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .btn {
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: center;
+  }
+
+  .pricing-route .btn {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+
+  .founder-story__copy {
+    padding: 1.5rem;
+  }
+}
